@@ -1,0 +1,5 @@
+{
+  "name": "Criador de Treinos Inteligente",
+  "description": "Um aplicativo para criar planos de treino personalizados com pesquisa de exercícios alimentada por IA e uma calculadora de 1RM.",
+  "requestFramePermissions": []
+}
